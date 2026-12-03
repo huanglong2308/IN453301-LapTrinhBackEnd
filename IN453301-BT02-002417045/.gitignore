@@ -1,0 +1,9 @@
+# .NET build artifacts
+src/bin/
+src/obj/
+
+# Local secrets & user-specific config
+src/appsettings.Development.json
+.env
+*.user
+*.suo
